@@ -1,0 +1,16 @@
+build*/
+.qmake.stash
+*.pro.user*
+Makefile*
+debug/
+release/
+*.o
+*.obj
+moc_*
+rates.json
+journal.json
+conversions.*
+compare_*.*
+records.json
+*.log
+*.log.[0-9]
